@@ -1,0 +1,64 @@
+/* Increase readability of bold and italic text */
+.cm-em,
+.markdown-preview-view em {
+    color: #f7dcd8;
+}
+
+.cm-strong,
+.markdown-preview-view strong {
+    color: #f2e7e6;
+}
+
+/* Hide empty line before table widget */
+.cm-line:has(+ .cm-table-widget) {
+    display: none !important;
+}
+
+/* Coloured headings for editor and preview */
+.cm-header-1,
+.markdown-preview-view h1 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h1);
+    color: #a35fe6;
+}
+
+.cm-header-2,
+.markdown-preview-view h2 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h2);
+    color: #6874eb;
+}
+
+.cm-header-3,
+.markdown-preview-view h3 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h3);
+    color: #6fa1ee;
+}
+
+.cm-header-4,
+.markdown-preview-view h4 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h4);
+    color: #8bdaeb;
+}
+
+.cm-header-5,
+.markdown-preview-view h5 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h5);
+    color: #9be1b9;
+}
+
+.cm-header-6,
+.markdown-preview-view h6 {
+    font-family: var(--font-family-editor);
+    font-weight: 700;
+    font-size: var(--font-size-h6);
+    color: #f2d6a0;
+}
